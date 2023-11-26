@@ -118,3 +118,9 @@ func main() {
 	fmt.Println(strings.Replace(b.String(), "&#43;", "+", -1))
 }
 ```
+
+Run command to decrypt the encrypted text:
+
+```
+sprig-aes decrypt --key 6Jsv61H7fbkeIkRvUpnZ98fu $(go run main.go)
+```
